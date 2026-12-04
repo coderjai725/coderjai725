@@ -1,4 +1,4 @@
-# Hi, I'm Jai 👋
+# Hi, I'm JaiPrakash Kumawat 👋
 
 **AI/ML Developer • Generative AI • LLMs • Full-Stack Developer**
 
